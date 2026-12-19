@@ -1,0 +1,8 @@
+# Maksymalny zasieg celowania wedka
+range: 45.0
+# Promien dzialania od punktu trafienia
+player-radius: 4.0
+# 4 HP = 2 serca
+health-after-hit: 4.0
+# Ogień 3x3 nad podlozem
+fire-enabled: true
